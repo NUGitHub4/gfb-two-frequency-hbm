@@ -64,7 +64,7 @@ Table 3 lists rounded speeds. Bistable interval widths are calculated from the u
 
 ## Literature comparisons
 
-Comparison values attributed to Zhou et al. originate from *Nonlinear dynamic analysis of supercritical and subcritical Hopf bifurcations in gas foil bearing-rotor systems*, https://doi.org/10.1007/s11071-021-06234-4. Experimental transition speeds originate from Bonello and Bin Hassan, *An experimental and theoretical analysis of a foil-air bearing rotor system*, https://doi.org/10.1016/j.jsv.2017.10.036, and the doctoral thesis of M.F. Bin Hassan (2017). Values read from published plots are subject to the resolution of those plots. The original papers remain the authoritative sources for the literature results.
+Comparison values attributed to Zhou et al. originate from *Nonlinear dynamic analysis of supercritical and subcritical Hopf bifurcations in gas foil bearing-rotor systems*, https://doi.org/10.1007/s11071-021-06234-4. Experimental transition speeds originate from Bonello and Bin Hassan, *An experimental and theoretical analysis of a foil-air bearing rotor system*, https://doi.org/10.1016/j.jsv.2017.10.036, and the doctoral thesis of M.F. Bin Hassan (2017). The original papers remain the authoritative sources for the literature results.
 
 ## Version history
 
