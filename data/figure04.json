@@ -1,0 +1,103 @@
+{
+  "open_1.5kg": {
+    "sync_points": 53,
+    "torus_points": 96,
+    "torus_A_range_um": [
+      1.1272086068587868,
+      51.1272091189668
+    ],
+    "torus_rpm_range": [
+      11962.60238473697,
+      14338.686054944412
+    ],
+    "torus_orbit_range_um": [
+      1.571975776645778,
+      35.975240357211725
+    ],
+    "torus_fsub_range_hz": [
+      90.29845502634602,
+      112.37368284142788
+    ],
+    "ns_floquet_rpm": 11962.056475853988,
+    "ns_floquet_hz": 90.29388397973275,
+    "ns_torus_rpm": 11962.3,
+    "sync_orbit_at_ns_um": 1.3588507401692613,
+    "fold": null,
+    "branch_end": {
+      "A_um": 51.1272091189668,
+      "rpm": 14338.686054944412,
+      "orbit_rms_um": 35.975240357211725,
+      "fsub_hz": 112.37368284142788,
+      "min_film_um": 1.9697109233628027
+    },
+    "bistable_width_rpm": null,
+    "replay_markers": [
+      {
+        "name": "P1",
+        "rpm": 12100.0,
+        "orbit_rms_um": 15.083525161946483,
+        "label": "stable"
+      }
+    ]
+  },
+  "open_2.0kg": {
+    "sync_points": 49,
+    "torus_points": 54,
+    "torus_A_range_um": [
+      0.25,
+      50.5
+    ],
+    "torus_rpm_range": [
+      13116.883474921604,
+      13779.04301124677
+    ],
+    "torus_orbit_range_um": [
+      1.0594628535845492,
+      35.65975988231567
+    ],
+    "torus_fsub_range_hz": [
+      92.50637493158204,
+      105.31960484286762
+    ],
+    "ns_floquet_rpm": 13366.609172110288,
+    "ns_floquet_hz": 92.5106950583836,
+    "ns_torus_rpm": 13365.6,
+    "sync_orbit_at_ns_um": 1.0446226543402493,
+    "fold": {
+      "rpm": 13116.883474921604,
+      "A_um": 29.0,
+      "orbit_rms_um": 20.513089538253578,
+      "fsub_hz": 95.0619590349705
+    },
+    "branch_end": {
+      "A_um": 50.5,
+      "rpm": 13779.04301124677,
+      "orbit_rms_um": 35.65975988231567,
+      "fsub_hz": 105.31960484286762,
+      "min_film_um": 2.8593230054975534
+    },
+    "bistable_width_rpm": 249.72569718868363,
+    "replay_markers": [
+      {
+        "name": "P2",
+        "rpm": 13235.7452890691,
+        "orbit_rms_um": 28.273146959724524,
+        "label": "stable"
+      },
+      {
+        "name": "P3",
+        "rpm": 13430.554100674277,
+        "orbit_rms_um": 31.792049868612065,
+        "label": "stable"
+      },
+      {
+        "name": "P4",
+        "rpm": 13239.208927211374,
+        "orbit_rms_um": 10.641351218453247,
+        "label": "unstable"
+      }
+    ],
+    "jump_to_orbit_rms_um": 30.845120510375413,
+    "jump_to_fsub_hz": 100.2495015551328
+  }
+}

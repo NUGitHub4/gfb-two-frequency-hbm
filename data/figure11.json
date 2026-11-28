@@ -1,0 +1,208 @@
+{
+  "threshold_unbalance": [
+    {
+      "mu_ratio": 0.25,
+      "mass_kg": 0.7399426358552521,
+      "bearing_number": 0.1396033411685664,
+      "eccentricity": 0.6928781497821889,
+      "rpm": 12546.62252725382,
+      "bracket_kg": [
+        0.7,
+        0.75
+      ],
+      "points": 6,
+      "fit_mass_kg": 0.7137046220479358,
+      "fit_eccentricity": 0.6872017165499594,
+      "fit_n": 5,
+      "fit_rms_c": 0.07950028156869271
+    },
+    {
+      "mu_ratio": 0.32,
+      "mass_kg": 0.8307158377984694,
+      "bearing_number": 0.17510654095793407,
+      "eccentricity": 0.6664445829624709,
+      "rpm": 12294.855223053848,
+      "bracket_kg": [
+        0.796,
+        0.853
+      ],
+      "points": 3,
+      "fit_mass_kg": 0.8307158377984694,
+      "fit_eccentricity": 0.6664445829624709,
+      "fit_n": 2,
+      "fit_rms_c": 0.0
+    },
+    {
+      "mu_ratio": 0.4,
+      "mass_kg": 0.9251746303239144,
+      "bearing_number": 0.21599295067234456,
+      "eccentricity": 0.6418142530496957,
+      "rpm": 12132.50878323109,
+      "bracket_kg": [
+        0.85,
+        0.929
+      ],
+      "points": 7,
+      "fit_mass_kg": 0.9435911600718495,
+      "fit_eccentricity": 0.6449091202824222,
+      "fit_n": 4,
+      "fit_rms_c": 0.034855180130439596
+    },
+    {
+      "mu_ratio": 0.5,
+      "mass_kg": 1.1899279916504724,
+      "bearing_number": 0.2850854746489948,
+      "eccentricity": 0.6448480689131983,
+      "rpm": 12810.795961197611,
+      "bracket_kg": [
+        1.064,
+        1.19
+      ],
+      "points": 4,
+      "fit_mass_kg": 1.1899279916504724,
+      "fit_eccentricity": 0.6448480689131983,
+      "fit_n": 2,
+      "fit_rms_c": 0.0
+    },
+    {
+      "mu_ratio": 0.63,
+      "mass_kg": 1.3434114602647425,
+      "bearing_number": 0.35600815057578417,
+      "eccentricity": 0.6229855230311353,
+      "rpm": 12696.68718741285,
+      "bracket_kg": [
+        1.342,
+        1.368
+      ],
+      "points": 5,
+      "fit_mass_kg": 1.3434114602647425,
+      "fit_eccentricity": 0.6229855230311353,
+      "fit_n": 2,
+      "fit_rms_c": 0.0
+    },
+    {
+      "mu_ratio": 0.8,
+      "mass_kg": 1.4972775337475388,
+      "bearing_number": 0.44573892505360696,
+      "eccentricity": 0.5966041780742978,
+      "rpm": 12518.768335742021,
+      "bracket_kg": [
+        1.495,
+        1.519
+      ],
+      "points": 3,
+      "fit_mass_kg": 1.4972775337475388,
+      "fit_eccentricity": 0.5966041780742978,
+      "fit_n": 2,
+      "fit_rms_c": 0.0
+    },
+    {
+      "mu_ratio": 1.0,
+      "mass_kg": 1.6471001008163828,
+      "bearing_number": 0.5497887373336887,
+      "eccentricity": 0.5707176437263523,
+      "rpm": 12352.84144942526,
+      "bracket_kg": [
+        1.645,
+        1.673
+      ],
+      "points": 5,
+      "fit_mass_kg": 1.6471001008163828,
+      "fit_eccentricity": 0.5707176437263523,
+      "fit_n": 2,
+      "fit_rms_c": 0.0
+    },
+    {
+      "mu_ratio": 1.6,
+      "mass_kg": 2.033486585796542,
+      "bearing_number": 0.860949413688168,
+      "eccentricity": 0.5227010006086776,
+      "rpm": 12090.066239401094,
+      "bracket_kg": [
+        2.033,
+        2.081
+      ],
+      "points": 5,
+      "fit_mass_kg": 2.033060085046615,
+      "fit_eccentricity": 0.5225866965887991,
+      "fit_n": 3,
+      "fit_rms_c": 0.0003837547377753608
+    },
+    {
+      "mu_ratio": 2.5,
+      "mass_kg": 2.5546404511248157,
+      "bearing_number": 1.322696623692749,
+      "eccentricity": 0.49750337865023203,
+      "rpm": 11887.520109928922,
+      "bracket_kg": [
+        2.482,
+        2.555
+      ],
+      "points": 5,
+      "fit_mass_kg": 2.554575186572101,
+      "fit_eccentricity": 0.49744152855036694,
+      "fit_n": 3,
+      "fit_rms_c": 4.393080238319361e-05
+    },
+    {
+      "mu_ratio": 4.0,
+      "mass_kg": 3.337225512244221,
+      "bearing_number": 2.066593777423965,
+      "eccentricity": 0.5007427422517537,
+      "rpm": 11608.234008526502,
+      "bracket_kg": [
+        3.315,
+        3.338
+      ],
+      "points": 5,
+      "fit_mass_kg": 3.337225512244221,
+      "fit_eccentricity": 0.5007427422517537,
+      "fit_n": 2,
+      "fit_rms_c": 0.0
+    }
+  ],
+  "load_scan": [
+    {
+      "mass_kg": 1.0,
+      "rpm": 10745.49732155784,
+      "bearing_number": 0.47825056515371106,
+      "eccentricity": 0.43811563982449253,
+      "curvature_rpm_per_um2": 0.45829963165282733
+    },
+    {
+      "mass_kg": 1.5,
+      "rpm": 11962.1,
+      "bearing_number": 0.5323979816129923,
+      "eccentricity": 0.5456444167649103,
+      "curvature_rpm_per_um2": 0.19013777541391189
+    },
+    {
+      "mass_kg": 1.75,
+      "rpm": 12646.463445854515,
+      "bearing_number": 0.5628569910898112,
+      "eccentricity": 0.5872340578001621,
+      "curvature_rpm_per_um2": -0.16532100511623612
+    },
+    {
+      "mass_kg": 2.0,
+      "rpm": 13366.82929947162,
+      "bearing_number": 0.5949183621273937,
+      "eccentricity": 0.6237056333111911,
+      "curvature_rpm_per_um2": -0.6675367146537047
+    },
+    {
+      "mass_kg": 2.5,
+      "rpm": 14893.983870011267,
+      "bearing_number": 0.66288753233717,
+      "eccentricity": 0.6859955864120229,
+      "curvature_rpm_per_um2": -1.898677553758921
+    },
+    {
+      "mass_kg": 2.75,
+      "rpm": 15690.665856969355,
+      "bearing_number": 0.6983455106055272,
+      "eccentricity": 0.713468083492683,
+      "curvature_rpm_per_um2": -2.542722646307851
+    }
+  ]
+}

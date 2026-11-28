@@ -1,0 +1,358 @@
+{
+  "fig4": {
+    "spectrum_style": "fft-peaks",
+    "spectrum_fit_residual_x_um": 0.002409989488195247,
+    "spectrum_lines_shown": [
+      {
+        "k": 0,
+        "l": 1,
+        "f_torus_hz": 101.10088479582129,
+        "f_transient_hz": 101.02912399774391,
+        "amp_torus_um": 31.240513804796024,
+        "amp_transient_um": 30.99535658905509,
+        "f_fft_peak_hz": 100.72915575505708,
+        "amp_fft_peak_um": 31.0036464433955
+      },
+      {
+        "k": 0,
+        "l": 2,
+        "f_torus_hz": 202.20176959164257,
+        "f_transient_hz": 202.05824799548782,
+        "amp_torus_um": 3.897010516663943,
+        "amp_transient_um": 3.855443609470629,
+        "f_fft_peak_hz": 202.577524351837,
+        "amp_fft_peak_um": 3.8529698993572112
+      },
+      {
+        "k": 1,
+        "l": -4,
+        "f_torus_hz": 180.5609708387139,
+        "f_transient_hz": 180.2739276464044,
+        "amp_torus_um": 0.16815082896107664,
+        "amp_transient_um": 0.16221538591742074,
+        "f_fft_peak_hz": 180.1932675173799,
+        "amp_fft_peak_um": 0.16222684132374937
+      },
+      {
+        "k": 1,
+        "l": -3,
+        "f_torus_hz": 79.46008604289258,
+        "f_transient_hz": 79.2448036486605,
+        "amp_torus_um": 0.6739182354439239,
+        "amp_transient_um": 0.6555651194805787,
+        "f_fft_peak_hz": 79.4641117623228,
+        "amp_fft_peak_um": 0.6561488266376017
+      },
+      {
+        "k": 1,
+        "l": -2,
+        "f_torus_hz": 21.640798752928678,
+        "f_transient_hz": 21.78432034908345,
+        "amp_torus_um": 0.5352185229680969,
+        "amp_transient_um": 0.5317523455374906,
+        "f_fft_peak_hz": 21.26504399273427,
+        "amp_fft_peak_um": 0.5314208800153508
+      },
+      {
+        "k": 1,
+        "l": -1,
+        "f_torus_hz": 122.74168354874996,
+        "f_transient_hz": 122.81344434682737,
+        "amp_torus_um": 1.587923905497127,
+        "amp_transient_um": 1.5687103467023338,
+        "f_fft_peak_hz": 123.1134125895142,
+        "amp_fft_peak_um": 1.5684596685253092
+      },
+      {
+        "k": 1,
+        "l": 0,
+        "f_torus_hz": 223.84256834457125,
+        "f_transient_hz": 223.84256834457128,
+        "amp_torus_um": 1.1592104873777613,
+        "amp_transient_um": 1.1534422864797234,
+        "f_fft_peak_hz": 223.84256834457128,
+        "amp_fft_peak_um": 1.1533686053248566
+      },
+      {
+        "k": 2,
+        "l": -6,
+        "f_torus_hz": 158.92017208578517,
+        "f_transient_hz": 158.489607297321,
+        "amp_torus_um": 0.007196365979294584,
+        "amp_transient_um": 0.00818827358346757,
+        "f_fft_peak_hz": 157.80901068292275,
+        "amp_fft_peak_um": 0.008087212115245422
+      },
+      {
+        "k": 2,
+        "l": -5,
+        "f_torus_hz": 57.819287289963874,
+        "f_transient_hz": 57.46048329957698,
+        "amp_torus_um": 0.007806594210337215,
+        "amp_transient_um": 0.007589843570411697,
+        "f_fft_peak_hz": 57.079854927865675,
+        "amp_fft_peak_um": 0.007398362323380773
+      },
+      {
+        "k": 2,
+        "l": -4,
+        "f_torus_hz": 43.281597505857356,
+        "f_transient_hz": 43.5686406981669,
+        "amp_torus_um": 0.03347831205850811,
+        "amp_transient_um": 0.03280856970265957,
+        "f_fft_peak_hz": 43.6493008271914,
+        "amp_fft_peak_um": 0.033055611662525776
+      },
+      {
+        "k": 2,
+        "l": -3,
+        "f_torus_hz": 144.38248230167866,
+        "f_transient_hz": 144.5977646959108,
+        "amp_torus_um": 0.027045633779877256,
+        "amp_transient_um": 0.026905389593501253,
+        "f_fft_peak_hz": 144.37845658224848,
+        "amp_fft_peak_um": 0.026848503553579362
+      },
+      {
+        "k": 2,
+        "l": -2,
+        "f_torus_hz": 245.48336709749992,
+        "f_transient_hz": 245.62688869365473,
+        "amp_torus_um": 0.008076178932135821,
+        "amp_transient_um": 0.007859071356164255,
+        "f_fft_peak_hz": 246.2268251790284,
+        "amp_fft_peak_um": 0.00811006400222951
+      }
+    ],
+    "rpm": 13430.554100674277,
+    "rotor_mass_kg": 2.0,
+    "steps_per_revolution": 1024,
+    "revolutions": 300,
+    "hbm_orders": [
+      2,
+      21
+    ],
+    "hbm_rms_um": 31.792049868612065,
+    "secondary_frequency_hz": 101.10088479582129,
+    "whirl_ratio": 0.45166067179944075,
+    "transient_secondary_frequency_hz": 101.02912399774391,
+    "transient_whirl_ratio": 0.4513400857795068,
+    "transient_tail_rms_um": 31.514816334320628,
+    "transient_tail_rms_ratio": 0.9912797842404888,
+    "orbit_rms_gap_um": 0.35659476898574194,
+    "steady_blocks": [
+      {
+        "revolutions": [
+          1,
+          20
+        ],
+        "mean_ratio": 0.5046726072357779
+      },
+      {
+        "revolutions": [
+          21,
+          40
+        ],
+        "mean_ratio": 0.7858451117411205
+      },
+      {
+        "revolutions": [
+          41,
+          60
+        ],
+        "mean_ratio": 0.962941486180347
+      },
+      {
+        "revolutions": [
+          61,
+          80
+        ],
+        "mean_ratio": 0.9892998550796968
+      },
+      {
+        "revolutions": [
+          81,
+          100
+        ],
+        "mean_ratio": 0.9912385117163313
+      },
+      {
+        "revolutions": [
+          101,
+          120
+        ],
+        "mean_ratio": 0.9913693852117851
+      },
+      {
+        "revolutions": [
+          121,
+          140
+        ],
+        "mean_ratio": 0.9913802237199505
+      },
+      {
+        "revolutions": [
+          141,
+          160
+        ],
+        "mean_ratio": 0.9913822224079197
+      },
+      {
+        "revolutions": [
+          161,
+          180
+        ],
+        "mean_ratio": 0.991382441076966
+      },
+      {
+        "revolutions": [
+          181,
+          200
+        ],
+        "mean_ratio": 0.9913830046281442
+      },
+      {
+        "revolutions": [
+          201,
+          220
+        ],
+        "mean_ratio": 0.9913843957787514
+      },
+      {
+        "revolutions": [
+          221,
+          240
+        ],
+        "mean_ratio": 0.9913848781359491
+      },
+      {
+        "revolutions": [
+          241,
+          260
+        ],
+        "mean_ratio": 0.9913833131739809
+      },
+      {
+        "revolutions": [
+          261,
+          280
+        ],
+        "mean_ratio": 0.9913807311274541
+      },
+      {
+        "revolutions": [
+          281,
+          300
+        ],
+        "mean_ratio": 0.991378861584469
+      }
+    ],
+    "steady_last_two_blocks": {
+      "revolutions": [
+        261,
+        300
+      ],
+      "mean_first_block": 0.9913807311274541,
+      "mean_second_block": 0.991378861584469,
+      "difference": -1.8695429850890122e-06,
+      "steady": true
+    },
+    "section_points": 300,
+    "section_settled_from_revolution": 100,
+    "section_gap_to_torus_curve_um": {
+      "mean": 0.28714479028605405,
+      "max": 0.4958960574900419
+    },
+    "section_radius_ratio_to_torus_curve": 0.9923701676886528,
+    "profile_rms_gap_nd": [
+      0.005171477237470406,
+      0.0010092175658430688
+    ],
+    "profiles": [
+      {
+        "name": "Rotor at bottom of orbit",
+        "x_um": 42.43455334645951,
+        "y_um": -0.43774225697377084,
+        "eccentricity_um": 42.436811095993754,
+        "line_of_centres_deg": 179.40897470878141,
+        "torus_x_um": 42.66413809745511,
+        "torus_y_um": -0.12380845542357712,
+        "sample": 40322,
+        "shaft_phase_rad": 2.3746022596469842,
+        "psi": 3.22478174120441,
+        "peak_hbm": 1.9663020921449639,
+        "peak_transient": 1.9605979138931475,
+        "peak_theta_deg": 185.4
+      },
+      {
+        "name": "Rotor at top of orbit",
+        "x_um": -21.514740201996137,
+        "y_um": 5.756384379668445,
+        "eccentricity_um": 22.27150661912839,
+        "line_of_centres_deg": 345.02105464985766,
+        "torus_x_um": -21.787467910114252,
+        "torus_y_um": 5.5439326691236355,
+        "sample": 39205,
+        "shaft_phase_rad": 1.803961406553512,
+        "psi": 0.1291780132589082,
+        "peak_hbm": 1.0231124346896114,
+        "peak_transient": 1.0235020461598692,
+        "peak_theta_deg": 273.6
+      }
+    ],
+    "torus_midplane_peak_pressure": {
+      "min": 1.001786523279317,
+      "max": 1.9735984553074752,
+      "spread_of_min_over_shaft_phase": 0.0062626944392982775,
+      "spread_of_max_over_shaft_phase": 0.11093239470730576
+    },
+    "torus_radius_um": {
+      "min": 19.713593392566615,
+      "max": 42.7671062314209
+    },
+    "strongest_lines": [
+      [
+        0,
+        1,
+        101.10088479582129,
+        3.1240513804796024e-05,
+        3.162718183071217e-05
+      ],
+      [
+        0,
+        2,
+        202.20176959164257,
+        3.897010516663943e-06,
+        4.5083445633889114e-06
+      ],
+      [
+        1,
+        -1,
+        122.74168354874996,
+        1.587923905497127e-06,
+        1.4270029175946918e-06
+      ],
+      [
+        1,
+        0,
+        223.84256834457125,
+        1.1592104873777613e-06,
+        1.2851469846749486e-06
+      ],
+      [
+        1,
+        -3,
+        79.46008604289258,
+        6.739182354439239e-07,
+        6.792563181005002e-07
+      ],
+      [
+        1,
+        -2,
+        21.640798752928678,
+        5.352185229680969e-07,
+        7.928027846324893e-07
+      ]
+    ]
+  }
+}

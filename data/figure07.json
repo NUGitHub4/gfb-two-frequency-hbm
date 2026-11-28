@@ -1,0 +1,150 @@
+{
+  "zhou_case": {
+    "seam": "vented",
+    "pressure_model": "gumbel",
+    "gas_viscosity_Pa_s": 1.95e-05,
+    "rotor_mass_kg": 2.04,
+    "load_N": 20.005565999999998,
+    "kb_N_m3": 5000000000.0,
+    "eta": 0.25,
+    "clearance_um": 31.8,
+    "unbalance_g_mm": 0.0,
+    "floquet": {
+      "bracket_rpm": [
+        17250.0,
+        17500.0
+      ],
+      "modulus_128": [
+        0.990256,
+        1.000119
+      ],
+      "modulus_256": [
+        0.991415,
+        1.001267
+      ],
+      "modulus_richardson": [
+        0.9925740000000001,
+        1.0024149999999998
+      ],
+      "ns_rpm": 17438.649527487047,
+      "order": 0.362343305964841,
+      "fsub_hz": 105.31296535586448
+    },
+    "ns_rpm_floquet": 17438.649527487047,
+    "ns_rpm_branch": 17424.091078114794,
+    "fsub_hz_branch": 105.39495246389943,
+    "curvature_rpm_per_um2": -4.865065217690264,
+    "type": "subcritical_fold",
+    "fold_rpm": 14937.501867377072,
+    "fold_modulation_um": 51.0,
+    "bistable_width_rpm": 2501.147660109975,
+    "film_failure": null,
+    "branch_stop": "minimum_amplitude_step_reached",
+    "whirl_ratio_last": 0.4425544912668446,
+    "resonance_stop": null,
+    "orders": [
+      0,
+      15
+    ],
+    "order_check": {
+      "to": [
+        1,
+        21
+      ],
+      "accepted": true,
+      "rpm_shift": 0.03568683353296365,
+      "fsub_shift_hz": 5.357301336061937e-05
+    },
+    "last_point": {
+      "target_modulation_um": 52.0,
+      "orbit_rms_um": 36.76955262170047,
+      "rpm": 14937.649049674206,
+      "fsub_hz": 110.17872793168722,
+      "min_film_um": 2.2624426599738747
+    },
+    "branch_points": 55,
+    "elapsed_s": 756.0748920440674,
+    "tag": "scan_vented_gumbel_m2.04_kb5e9_u0_mu1.95e-5_central",
+    "continuation_csv": [
+      "results/sefm_scan_vented_gumbel_m2.04_kb5e9_u0_mu1.95e-5_central_torus_branch_tail_h0l15_20261101_v1/amplitude_continuation.csv",
+      "results/sefm_scan_vented_gumbel_m2.04_kb5e9_u0_mu1.95e-5_central_torus_branch_up_h0l15_20261101_v1/amplitude_continuation.csv"
+    ],
+    "hopf_rpm_over_zhou": 1.004125613375197
+  },
+  "orbit_16000": {
+    "rpm": 15999.999999999998,
+    "fsub_hz": 106.59091717810227,
+    "whirl_ratio": 0.3997159394178836,
+    "centre_eps_xy": [
+      0.4276497881391262,
+      0.3296444105542802
+    ],
+    "eps_x_range": [
+      -0.04614766072929378,
+      0.9753717907712426
+    ],
+    "eps_y_range": [
+      -0.13875660429534986,
+      0.788608976574878
+    ],
+    "semi_axes_nd": [
+      0.35174442444577186,
+      0.58799029610638
+    ],
+    "orbit_rms_um": 15.346409469509974,
+    "extent_pp_um_xy": [
+      32.48431855771706,
+      29.49022547167325
+    ],
+    "rms_over_zhou": 1.045108258955958
+  },
+  "equilibrium_16000": {
+    "rpm": 16000.0,
+    "mass_kg": 2.04,
+    "load_N": 20.005565999999998,
+    "eps_x": 0.5238296645386668,
+    "eps_y": 0.39062450220927436,
+    "eccentricity": 0.6534409071805465,
+    "attitude_deg": 36.71222581170287,
+    "min_film_um": 14.40922795654024
+  },
+  "zhou_g1_case": {
+    "ns_rpm_floquet": 17419.851835945887,
+    "ns_rpm_branch": 17417.07318363624,
+    "fsub_hz_branch": 105.45926005932265,
+    "curvature_rpm_per_um2": -4.978524508801974,
+    "type": "subcritical_fold",
+    "fold_rpm": 14943.1,
+    "branch_stop": "minimum_amplitude_step_reached",
+    "floquet_17350": {
+      "128": 0.9950786001970521,
+      "256": 0.9962576381905891,
+      "richardson": 0.9974366761841261,
+      "order": 0.3645690916535507
+    },
+    "torus_17350": {
+      "rpm": 17350.0,
+      "fsub_hz": 105.47793925770085,
+      "modulation_um": 3.7043492492441006,
+      "orbit_rms_um": 2.7062489503673577
+    },
+    "sync_17350": {
+      "centre_eps_yx": [
+        0.3847325114572546,
+        0.5009879475572176
+      ],
+      "orbit_rms_um": 0.6832305207919455
+    },
+    "zhou_fig7c_area": {
+      "centre_eps_yx": [
+        0.38385036365812475,
+        0.4996406760708231
+      ],
+      "rms_um": 1.5786736714658491,
+      "radius_um_1_99": [
+        0.21411173654467536,
+        2.526020636141425
+      ]
+    }
+  }
+}

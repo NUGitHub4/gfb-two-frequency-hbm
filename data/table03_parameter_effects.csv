@@ -1,0 +1,20 @@
+Value,Onset type,Onset speed(rpm),Fold speed(rpm),Jump orbit RMS(µm)
+Mass per bearing (kg),,,,
+1.0,Supercritical,10 745,—,—
+1.5,Supercritical,11 962,—,—
+1.75,Subcritical,12 646,12 622,16.9
+2.0,Subcritical,13 367,13 117,30.8
+2.5,Subcritical,14 894,13 634,Film limit
+2.75,Subcritical,15 691,13 743,Film limit
+Foil stiffness relative to baseline,,,,
+0.25,Subcritical,12 482,Film limit,Film limit
+0.5,Subcritical,12 214,12 160,20.8
+0.75,Supercritical,12 063,—,—
+1.0,Supercritical,11 962,—,—
+1.5,Supercritical,11 841,—,—
+2.0,Supercritical,11 769,—,—
+Radial clearance (µm),,,,
+31.8,Supercritical,11 962,—,—
+35,Supercritical,11 945,—,—
+40,Subcritical,12 184,11 938,35.6
+45,Subcritical,12 704,11 858,Film limit

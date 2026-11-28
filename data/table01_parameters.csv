@@ -1,0 +1,36 @@
+Quantity,Value
+(a) Physical parameters,
+Bearing and gas,
+Journal radius R,19.05 mm
+Bearing length L,38.1 mm
+Radial clearance h_0,31.8 µm
+Ambient pressure p_a,101.325 kPa
+Gas viscosity μ,2.0×10^(-5) Pa·s
+Foil,
+Stiffness per unit area k_b,4.64×10^(9) N·m^(-3)
+Loss factor η,0.25
+Rotor,
+Mass per bearing m,1.5 kg
+Static load per bearing W,14.7 N
+Unbalance U,1.5 g·mm
+Unbalance eccentricity U/m,1 µm
+(b) Numerical settings,
+Spatial grid,
+Circumferential grid,201 nodes
+Axial grid,10 nodes
+Harmonic balance,
+Synchronous harmonic order,H=9
+Two-frequency harmonic orders,H1×L15; convergence checked with higher orders
+Phase sampling grids at H1×L15,8×128
+Unknowns at H1×L15,149 732
+Linear solver,GMRES
+Film and rotor residual tolerances,"Film 10^(-7), rotor 10^(-6)"
+Amplitude step ΔA,"0.5–1 µm, halved if convergence fails"
+Whirl amplitude of the initial guess,1 µm
+Film-thickness limit for continuation,2 µm
+Time integration and Floquet analysis,
+Film and foil time integration,Backward Euler
+Rotor time integration,Newmark average acceleration
+Time steps per revolution,"256, 512 and 1024"
+Floquet analysis,Shooting and Arnoldi iteration
+Time steps for Floquet analysis,"128, 256 and 512 per revolution"
