@@ -1,0 +1,230 @@
+{
+  "figure": 6,
+  "coordinates": "Values as supplied to the plotting axes, before rendering. Axis labels give the plotted quantities and units.",
+  "axes": [
+    {
+      "axis": 0,
+      "x_label": "y (µm)",
+      "y_label": "x (µm)",
+      "x_limits": [
+        -45.0,
+        45.0
+      ],
+      "y_limits": [
+        45.0,
+        -45.0
+      ],
+      "series": [
+        {
+          "file": "axis01_series01.csv",
+          "label": "_child0",
+          "color": "#000000",
+          "line_style": ":",
+          "marker": "None",
+          "points": 361
+        },
+        {
+          "file": "axis01_series02.csv",
+          "label": "_child2",
+          "color": "#000000",
+          "line_style": "None",
+          "marker": "+",
+          "points": 1
+        },
+        {
+          "file": "axis01_series03.csv",
+          "label": "_child3",
+          "color": "#ff0000",
+          "line_style": "-",
+          "marker": "None",
+          "points": 8192
+        },
+        {
+          "file": "axis01_series04.csv",
+          "label": "_child4",
+          "color": "#000000",
+          "line_style": "-",
+          "marker": "None",
+          "points": 8192
+        },
+        {
+          "file": "axis01_series05.csv",
+          "label": "_child5",
+          "color": "#0000ff",
+          "line_style": "-",
+          "marker": "None",
+          "points": 361
+        }
+      ]
+    },
+    {
+      "axis": 1,
+      "x_label": "Frequency (Hz)",
+      "y_label": "Amplitude of x (µm)",
+      "x_limits": [
+        0.0,
+        250.0
+      ],
+      "y_limits": [
+        0.001,
+        100.0
+      ],
+      "series": [
+        {
+          "file": "axis02_series01.csv",
+          "label": "_child12",
+          "color": "#000000",
+          "line_style": "None",
+          "marker": "o",
+          "points": 12
+        },
+        {
+          "file": "axis02_segments01.csv",
+          "label": "_child0",
+          "kind": "line_segments"
+        },
+        {
+          "file": "axis02_segments02.csv",
+          "label": "_child1",
+          "kind": "line_segments"
+        },
+        {
+          "file": "axis02_segments03.csv",
+          "label": "_child2",
+          "kind": "line_segments"
+        },
+        {
+          "file": "axis02_segments04.csv",
+          "label": "_child3",
+          "kind": "line_segments"
+        },
+        {
+          "file": "axis02_segments05.csv",
+          "label": "_child4",
+          "kind": "line_segments"
+        },
+        {
+          "file": "axis02_segments06.csv",
+          "label": "_child5",
+          "kind": "line_segments"
+        },
+        {
+          "file": "axis02_segments07.csv",
+          "label": "_child6",
+          "kind": "line_segments"
+        },
+        {
+          "file": "axis02_segments08.csv",
+          "label": "_child7",
+          "kind": "line_segments"
+        },
+        {
+          "file": "axis02_segments09.csv",
+          "label": "_child8",
+          "kind": "line_segments"
+        },
+        {
+          "file": "axis02_segments10.csv",
+          "label": "_child9",
+          "kind": "line_segments"
+        },
+        {
+          "file": "axis02_segments11.csv",
+          "label": "_child10",
+          "kind": "line_segments"
+        },
+        {
+          "file": "axis02_segments12.csv",
+          "label": "_child11",
+          "kind": "line_segments"
+        }
+      ]
+    },
+    {
+      "axis": 2,
+      "x_label": "y (µm)",
+      "y_label": "x (µm)",
+      "x_limits": [
+        -40.0,
+        40.0
+      ],
+      "y_limits": [
+        50.0,
+        -30.0
+      ],
+      "series": [
+        {
+          "file": "axis03_series01.csv",
+          "label": "_child0",
+          "color": "#ff0000",
+          "line_style": "-",
+          "marker": "None",
+          "points": 721
+        },
+        {
+          "file": "axis03_series02.csv",
+          "label": "_child1",
+          "color": "#000000",
+          "line_style": "None",
+          "marker": "o",
+          "points": 200
+        },
+        {
+          "file": "axis03_series03.csv",
+          "label": "_child2",
+          "color": "#0000ff",
+          "line_style": "None",
+          "marker": "o",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "axis": 3,
+      "x_label": "θ (deg)",
+      "y_label": "Mid-plane $p/p_a$",
+      "x_limits": [
+        -10.0,
+        370.0
+      ],
+      "y_limits": [
+        0.8,
+        2.6
+      ],
+      "series": [
+        {
+          "file": "axis04_series01.csv",
+          "label": "_child0",
+          "color": "#ff0000",
+          "line_style": "-",
+          "marker": "None",
+          "points": 201
+        },
+        {
+          "file": "axis04_series02.csv",
+          "label": "_child1",
+          "color": "#000000",
+          "line_style": "None",
+          "marker": "o",
+          "points": 26
+        },
+        {
+          "file": "axis04_series03.csv",
+          "label": "_child2",
+          "color": "#ff0000",
+          "line_style": "--",
+          "marker": "None",
+          "points": 201
+        },
+        {
+          "file": "axis04_series04.csv",
+          "label": "_child3",
+          "color": "#000000",
+          "line_style": "None",
+          "marker": "o",
+          "points": 26
+        }
+      ]
+    }
+  ]
+}

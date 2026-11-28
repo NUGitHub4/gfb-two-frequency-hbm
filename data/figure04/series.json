@@ -1,0 +1,306 @@
+{
+  "figure": 4,
+  "coordinates": "Values as supplied to the plotting axes, before rendering. Axis labels give the plotted quantities and units.",
+  "axes": [
+    {
+      "axis": 0,
+      "x_label": "",
+      "y_label": "Rotor orbit RMS (µm)",
+      "x_limits": [
+        11700.0,
+        14500.0
+      ],
+      "y_limits": [
+        0.0,
+        40.0
+      ],
+      "series": [
+        {
+          "file": "axis01_series01.csv",
+          "label": "_child0",
+          "color": "#0000ff",
+          "line_style": "-",
+          "marker": "None",
+          "points": 33
+        },
+        {
+          "file": "axis01_series02.csv",
+          "label": "_child1",
+          "color": "#0000ff",
+          "line_style": "--",
+          "marker": "None",
+          "points": 22
+        },
+        {
+          "file": "axis01_series03.csv",
+          "label": "_child3",
+          "color": "#ff0000",
+          "line_style": "-",
+          "marker": "None",
+          "points": 97
+        },
+        {
+          "file": "axis01_series04.csv",
+          "label": "_child4",
+          "color": "(0.12156862745098039, 0.4666666666666667, 0.7058823529411765)",
+          "line_style": "None",
+          "marker": "o",
+          "points": 1
+        },
+        {
+          "file": "axis01_series05.csv",
+          "label": "_child6",
+          "color": "#ff0000",
+          "line_style": "None",
+          "marker": "*",
+          "points": 1
+        },
+        {
+          "file": "axis01_series06.csv",
+          "label": "_child7",
+          "color": "(1.0, 0.4980392156862745, 0.054901960784313725)",
+          "line_style": "None",
+          "marker": "s",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "axis": 1,
+      "x_label": "",
+      "y_label": "",
+      "x_limits": [
+        12900.0,
+        13900.0
+      ],
+      "y_limits": [
+        0.0,
+        40.0
+      ],
+      "series": [
+        {
+          "file": "axis02_series01.csv",
+          "label": "_child0",
+          "color": "#0000ff",
+          "line_style": "-",
+          "marker": "None",
+          "points": 44
+        },
+        {
+          "file": "axis02_series02.csv",
+          "label": "_child1",
+          "color": "#0000ff",
+          "line_style": "--",
+          "marker": "None",
+          "points": 7
+        },
+        {
+          "file": "axis02_series03.csv",
+          "label": "_child3",
+          "color": "#ff0000",
+          "line_style": "--",
+          "marker": "None",
+          "points": 33
+        },
+        {
+          "file": "axis02_series04.csv",
+          "label": "_child4",
+          "color": "#ff0000",
+          "line_style": "-",
+          "marker": "None",
+          "points": 23
+        },
+        {
+          "file": "axis02_series05.csv",
+          "label": "_child5",
+          "color": "(0.12156862745098039, 0.4666666666666667, 0.7058823529411765)",
+          "line_style": "None",
+          "marker": "o",
+          "points": 1
+        },
+        {
+          "file": "axis02_series06.csv",
+          "label": "_child7",
+          "color": "(1.0, 0.4980392156862745, 0.054901960784313725)",
+          "line_style": "None",
+          "marker": "o",
+          "points": 1
+        },
+        {
+          "file": "axis02_series07.csv",
+          "label": "_child9",
+          "color": "(0.17254901960784313, 0.6274509803921569, 0.17254901960784313)",
+          "line_style": "None",
+          "marker": "o",
+          "points": 1
+        },
+        {
+          "file": "axis02_series08.csv",
+          "label": "_child11",
+          "color": "#ff0000",
+          "line_style": "None",
+          "marker": "*",
+          "points": 1
+        },
+        {
+          "file": "axis02_series09.csv",
+          "label": "_child12",
+          "color": "(0.8392156862745098, 0.15294117647058825, 0.1568627450980392)",
+          "line_style": "None",
+          "marker": "s",
+          "points": 1
+        },
+        {
+          "file": "axis02_series10.csv",
+          "label": "_child13",
+          "color": "#000000",
+          "line_style": "None",
+          "marker": "x",
+          "points": 1
+        },
+        {
+          "file": "axis02_series11.csv",
+          "label": "_child18",
+          "color": "#000000",
+          "line_style": ":",
+          "marker": "None",
+          "points": 2
+        },
+        {
+          "file": "axis02_series12.csv",
+          "label": "_child19",
+          "color": "#000000",
+          "line_style": ":",
+          "marker": "None",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "axis": 2,
+      "x_label": "Shaft speed (rpm)",
+      "y_label": "Whirl frequency (Hz)",
+      "x_limits": [
+        11700.0,
+        14500.0
+      ],
+      "y_limits": [
+        88.0,
+        114.0
+      ],
+      "series": [
+        {
+          "file": "axis03_series01.csv",
+          "label": "_child0",
+          "color": "#0000ff",
+          "line_style": "-",
+          "marker": "None",
+          "points": 11
+        },
+        {
+          "file": "axis03_series02.csv",
+          "label": "_child1",
+          "color": "#0000ff",
+          "line_style": "--",
+          "marker": "None",
+          "points": 12
+        },
+        {
+          "file": "axis03_series03.csv",
+          "label": "_child2",
+          "color": "#ff0000",
+          "line_style": "-",
+          "marker": "None",
+          "points": 97
+        },
+        {
+          "file": "axis03_series04.csv",
+          "label": "_child3",
+          "color": "#ff0000",
+          "line_style": "None",
+          "marker": "*",
+          "points": 1
+        },
+        {
+          "file": "axis03_series05.csv",
+          "label": "_child4",
+          "color": "(0.12156862745098039, 0.4666666666666667, 0.7058823529411765)",
+          "line_style": "None",
+          "marker": "s",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "axis": 3,
+      "x_label": "Shaft speed (rpm)",
+      "y_label": "",
+      "x_limits": [
+        12900.0,
+        13900.0
+      ],
+      "y_limits": [
+        90.0,
+        107.0
+      ],
+      "series": [
+        {
+          "file": "axis04_series01.csv",
+          "label": "_child0",
+          "color": "#0000ff",
+          "line_style": "-",
+          "marker": "None",
+          "points": 8
+        },
+        {
+          "file": "axis04_series02.csv",
+          "label": "_child1",
+          "color": "#0000ff",
+          "line_style": "--",
+          "marker": "None",
+          "points": 3
+        },
+        {
+          "file": "axis04_series03.csv",
+          "label": "_child2",
+          "color": "#ff0000",
+          "line_style": "--",
+          "marker": "None",
+          "points": 33
+        },
+        {
+          "file": "axis04_series04.csv",
+          "label": "_child3",
+          "color": "#ff0000",
+          "line_style": "-",
+          "marker": "None",
+          "points": 23
+        },
+        {
+          "file": "axis04_series05.csv",
+          "label": "_child4",
+          "color": "#ff0000",
+          "line_style": "None",
+          "marker": "*",
+          "points": 1
+        },
+        {
+          "file": "axis04_series06.csv",
+          "label": "_child5",
+          "color": "#000000",
+          "line_style": "None",
+          "marker": "x",
+          "points": 1
+        },
+        {
+          "file": "axis04_series07.csv",
+          "label": "_child6",
+          "color": "(0.12156862745098039, 0.4666666666666667, 0.7058823529411765)",
+          "line_style": "None",
+          "marker": "s",
+          "points": 1
+        }
+      ]
+    }
+  ]
+}

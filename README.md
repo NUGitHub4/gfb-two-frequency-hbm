@@ -4,9 +4,29 @@ Numerical data accompanying **Efficient Two-Frequency Harmonic Balance Analysis 
 
 Authors are Bo Liu, Akira Heya, Riko Ogawara and Tsuyoshi Inoue, Nagoya University.
 
-This initial data deposit contains numerical summaries, available response arrays and tables supporting the manuscript. Coverage is described below. Some figure files contain summary values and selected samples. They support comparison with the reported results but do not contain every point of every plotted curve. Figures 1 and 2 are schematics.
+This data deposit contains the numerical coordinates of plotted curves and markers for Figures 3–11, numerical summaries, and the values reported in Tables 1–3. Figures 1 and 2 are schematics. Curve data were extracted from the archived plotting inputs and saved numerical results.
 
-## Files
+## Plot coordinates
+
+Each directory from `data/figure03/` to `data/figure11/` contains CSV coordinates and a `series.json` index. The complete file listing is [data/plot_series_index.csv](data/plot_series_index.csv).
+
+CSV columns `x` and `y` are the horizontal and vertical coordinates shown on the corresponding axes. Consult the axis labels in `series.json` for the physical quantities and units. For an orbit panel, the horizontal coordinate can be rotor displacement y and the vertical coordinate rotor displacement x. Line-segment files use `segment, point, x, y` and include spectral bars where applicable.
+
+The indexes identify each series by its plotted color, line style and marker. Labels beginning with `_child` are automatic plotting labels. They can be identified using the style and axis information. Axis numbers follow the stored plotting axes, including auxiliary frequency axes. Reference points, nominal-clearance curves and plotted literature comparisons are included where present. Shaded backgrounds and lettering are graphical annotations.
+
+| Figure | CSV series files |
+|---|---:|
+| [3](data/figure03/) | 10 |
+| [4](data/figure04/) | 30 |
+| [5](data/figure05/) | 3 |
+| [6](data/figure06/) | 25 |
+| [7](data/figure07/) | 18 |
+| [8](data/figure08/) | 16 |
+| [9](data/figure09/) | 12 |
+| [10](data/figure10/) | 25 |
+| [11](data/figure11/) | 9 |
+
+## Numerical summaries and tables
 
 | File | Contents |
 |---|---|
@@ -49,3 +69,5 @@ Comparison values attributed to Zhou et al. originate from *Nonlinear dynamic an
 ## Version history
 
 Initial deposit prepared on 28 November 2026 from the figure exports and tables accompanying the submission manuscript. Subsequent corrections and additions are recorded in GitHub commits.
+
+On 28 November 2026, the deposit was expanded with per-series CSV plot coordinates. File integrity can be checked with `SHA256SUMS.txt`.

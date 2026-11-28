@@ -1,0 +1,93 @@
+{
+  "figure": 11,
+  "coordinates": "Values as supplied to the plotting axes, before rendering. Axis labels give the plotted quantities and units.",
+  "axes": [
+    {
+      "axis": 0,
+      "x_label": "Bearing number at the onset, $\\Lambda$",
+      "y_label": "Eccentricity at the onset, $\\varepsilon$",
+      "x_limits": [
+        0.27,
+        2.2
+      ],
+      "y_limits": [
+        0.42,
+        0.75
+      ],
+      "series": [
+        {
+          "file": "axis01_series01.csv",
+          "label": "_child1",
+          "color": "#000000",
+          "line_style": "-",
+          "marker": "None",
+          "points": 8
+        },
+        {
+          "file": "axis01_series02.csv",
+          "label": "_child2",
+          "color": "#000000",
+          "line_style": "None",
+          "marker": "D",
+          "points": 7
+        },
+        {
+          "file": "axis01_series03.csv",
+          "label": "_child3",
+          "color": "#ff0000",
+          "line_style": "-",
+          "marker": "None",
+          "points": 6
+        },
+        {
+          "file": "axis01_series04.csv",
+          "label": "_child4",
+          "color": "(0.12156862745098039, 0.4666666666666667, 0.7058823529411765)",
+          "line_style": "None",
+          "marker": "o",
+          "points": 1
+        },
+        {
+          "file": "axis01_series05.csv",
+          "label": "_child5",
+          "color": "(1.0, 0.4980392156862745, 0.054901960784313725)",
+          "line_style": "None",
+          "marker": "o",
+          "points": 1
+        },
+        {
+          "file": "axis01_series06.csv",
+          "label": "_child6",
+          "color": "(0.17254901960784313, 0.6274509803921569, 0.17254901960784313)",
+          "line_style": "None",
+          "marker": "s",
+          "points": 1
+        },
+        {
+          "file": "axis01_series07.csv",
+          "label": "_child7",
+          "color": "(0.8392156862745098, 0.15294117647058825, 0.1568627450980392)",
+          "line_style": "None",
+          "marker": "s",
+          "points": 1
+        },
+        {
+          "file": "axis01_series08.csv",
+          "label": "_child8",
+          "color": "(0.5803921568627451, 0.403921568627451, 0.7411764705882353)",
+          "line_style": "None",
+          "marker": "s",
+          "points": 1
+        },
+        {
+          "file": "axis01_series09.csv",
+          "label": "_child9",
+          "color": "(0.5490196078431373, 0.33725490196078434, 0.29411764705882354)",
+          "line_style": "None",
+          "marker": "s",
+          "points": 1
+        }
+      ]
+    }
+  ]
+}

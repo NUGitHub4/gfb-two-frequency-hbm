@@ -1,0 +1,45 @@
+{
+  "figure": 5,
+  "coordinates": "Values as supplied to the plotting axes, before rendering. Axis labels give the plotted quantities and units.",
+  "axes": [
+    {
+      "axis": 0,
+      "x_label": "Revolutions",
+      "y_label": "Rotor orbit RMS (µm)",
+      "x_limits": [
+        -20.0,
+        300.0
+      ],
+      "y_limits": [
+        0.0,
+        32.0
+      ],
+      "series": [
+        {
+          "file": "axis01_series04.csv",
+          "label": "_child3",
+          "color": "#0000ff",
+          "line_style": "-",
+          "marker": "None",
+          "points": 2
+        },
+        {
+          "file": "axis01_series05.csv",
+          "label": "_child4",
+          "color": "#0000ff",
+          "line_style": "-",
+          "marker": "None",
+          "points": 301
+        },
+        {
+          "file": "axis01_series06.csv",
+          "label": "_child5",
+          "color": "#ff0000",
+          "line_style": "-",
+          "marker": "None",
+          "points": 301
+        }
+      ]
+    }
+  ]
+}

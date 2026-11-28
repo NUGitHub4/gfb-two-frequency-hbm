@@ -1,0 +1,149 @@
+figure,axis,file,x_quantity,y_quantity,plot_label,color,line_style,marker,rows
+3,1,data/figure03/axis01_series01.csv,Shaft speed (rpm),Synchronous orbit RMS (µm),_child0,#0000ff,-,None,33
+3,1,data/figure03/axis01_series02.csv,Shaft speed (rpm),Synchronous orbit RMS (µm),_child1,#0000ff,--,None,18
+3,1,data/figure03/axis01_series03.csv,Shaft speed (rpm),Synchronous orbit RMS (µm),_child2,#ff0000,None,*,1
+3,1,data/figure03/axis01_series04.csv,Shaft speed (rpm),Synchronous orbit RMS (µm),_child3,#000000,-,None,44
+3,1,data/figure03/axis01_series05.csv,Shaft speed (rpm),Synchronous orbit RMS (µm),_child4,#000000,--,None,7
+3,1,data/figure03/axis01_series06.csv,Shaft speed (rpm),Synchronous orbit RMS (µm),_child5,#ff0000,None,*,1
+3,2,data/figure03/axis02_series01.csv,Shaft speed (rpm),Floquet multiplier modulus $|\mu|$,_child0,#0000ff,-,o,21
+3,2,data/figure03/axis02_series02.csv,Shaft speed (rpm),Floquet multiplier modulus $|\mu|$,_child1,#ff0000,None,*,1
+3,2,data/figure03/axis02_series03.csv,Shaft speed (rpm),Floquet multiplier modulus $|\mu|$,_child2,#000000,-,s,9
+3,2,data/figure03/axis02_series04.csv,Shaft speed (rpm),Floquet multiplier modulus $|\mu|$,_child3,#ff0000,None,*,1
+4,1,data/figure04/axis01_series01.csv,,Rotor orbit RMS (µm),_child0,#0000ff,-,None,33
+4,1,data/figure04/axis01_series02.csv,,Rotor orbit RMS (µm),_child1,#0000ff,--,None,22
+4,1,data/figure04/axis01_series03.csv,,Rotor orbit RMS (µm),_child3,#ff0000,-,None,97
+4,1,data/figure04/axis01_series04.csv,,Rotor orbit RMS (µm),_child4,"(0.12156862745098039, 0.4666666666666667, 0.7058823529411765)",None,o,1
+4,1,data/figure04/axis01_series05.csv,,Rotor orbit RMS (µm),_child6,#ff0000,None,*,1
+4,1,data/figure04/axis01_series06.csv,,Rotor orbit RMS (µm),_child7,"(1.0, 0.4980392156862745, 0.054901960784313725)",None,s,1
+4,2,data/figure04/axis02_series01.csv,,,_child0,#0000ff,-,None,44
+4,2,data/figure04/axis02_series02.csv,,,_child1,#0000ff,--,None,7
+4,2,data/figure04/axis02_series03.csv,,,_child3,#ff0000,--,None,33
+4,2,data/figure04/axis02_series04.csv,,,_child4,#ff0000,-,None,23
+4,2,data/figure04/axis02_series05.csv,,,_child5,"(0.12156862745098039, 0.4666666666666667, 0.7058823529411765)",None,o,1
+4,2,data/figure04/axis02_series06.csv,,,_child7,"(1.0, 0.4980392156862745, 0.054901960784313725)",None,o,1
+4,2,data/figure04/axis02_series07.csv,,,_child9,"(0.17254901960784313, 0.6274509803921569, 0.17254901960784313)",None,o,1
+4,2,data/figure04/axis02_series08.csv,,,_child11,#ff0000,None,*,1
+4,2,data/figure04/axis02_series09.csv,,,_child12,"(0.8392156862745098, 0.15294117647058825, 0.1568627450980392)",None,s,1
+4,2,data/figure04/axis02_series10.csv,,,_child13,#000000,None,x,1
+4,2,data/figure04/axis02_series11.csv,,,_child18,#000000,:,None,2
+4,2,data/figure04/axis02_series12.csv,,,_child19,#000000,:,None,2
+4,3,data/figure04/axis03_series01.csv,Shaft speed (rpm),Whirl frequency (Hz),_child0,#0000ff,-,None,11
+4,3,data/figure04/axis03_series02.csv,Shaft speed (rpm),Whirl frequency (Hz),_child1,#0000ff,--,None,12
+4,3,data/figure04/axis03_series03.csv,Shaft speed (rpm),Whirl frequency (Hz),_child2,#ff0000,-,None,97
+4,3,data/figure04/axis03_series04.csv,Shaft speed (rpm),Whirl frequency (Hz),_child3,#ff0000,None,*,1
+4,3,data/figure04/axis03_series05.csv,Shaft speed (rpm),Whirl frequency (Hz),_child4,"(0.12156862745098039, 0.4666666666666667, 0.7058823529411765)",None,s,1
+4,4,data/figure04/axis04_series01.csv,Shaft speed (rpm),,_child0,#0000ff,-,None,8
+4,4,data/figure04/axis04_series02.csv,Shaft speed (rpm),,_child1,#0000ff,--,None,3
+4,4,data/figure04/axis04_series03.csv,Shaft speed (rpm),,_child2,#ff0000,--,None,33
+4,4,data/figure04/axis04_series04.csv,Shaft speed (rpm),,_child3,#ff0000,-,None,23
+4,4,data/figure04/axis04_series05.csv,Shaft speed (rpm),,_child4,#ff0000,None,*,1
+4,4,data/figure04/axis04_series06.csv,Shaft speed (rpm),,_child5,#000000,None,x,1
+4,4,data/figure04/axis04_series07.csv,Shaft speed (rpm),,_child6,"(0.12156862745098039, 0.4666666666666667, 0.7058823529411765)",None,s,1
+5,1,data/figure05/axis01_series04.csv,Revolutions,Rotor orbit RMS (µm),_child3,#0000ff,-,None,2
+5,1,data/figure05/axis01_series05.csv,Revolutions,Rotor orbit RMS (µm),_child4,#0000ff,-,None,301
+5,1,data/figure05/axis01_series06.csv,Revolutions,Rotor orbit RMS (µm),_child5,#ff0000,-,None,301
+6,1,data/figure06/axis01_series01.csv,y (µm),x (µm),_child0,#000000,:,None,361
+6,1,data/figure06/axis01_series02.csv,y (µm),x (µm),_child2,#000000,None,+,1
+6,1,data/figure06/axis01_series03.csv,y (µm),x (µm),_child3,#ff0000,-,None,8192
+6,1,data/figure06/axis01_series04.csv,y (µm),x (µm),_child4,#000000,-,None,8192
+6,1,data/figure06/axis01_series05.csv,y (µm),x (µm),_child5,#0000ff,-,None,361
+6,2,data/figure06/axis02_series01.csv,Frequency (Hz),Amplitude of x (µm),_child12,#000000,None,o,12
+6,2,data/figure06/axis02_segments01.csv,Frequency (Hz),Amplitude of x (µm),_child0,,,,2
+6,2,data/figure06/axis02_segments02.csv,Frequency (Hz),Amplitude of x (µm),_child1,,,,2
+6,2,data/figure06/axis02_segments03.csv,Frequency (Hz),Amplitude of x (µm),_child2,,,,2
+6,2,data/figure06/axis02_segments04.csv,Frequency (Hz),Amplitude of x (µm),_child3,,,,2
+6,2,data/figure06/axis02_segments05.csv,Frequency (Hz),Amplitude of x (µm),_child4,,,,2
+6,2,data/figure06/axis02_segments06.csv,Frequency (Hz),Amplitude of x (µm),_child5,,,,2
+6,2,data/figure06/axis02_segments07.csv,Frequency (Hz),Amplitude of x (µm),_child6,,,,2
+6,2,data/figure06/axis02_segments08.csv,Frequency (Hz),Amplitude of x (µm),_child7,,,,2
+6,2,data/figure06/axis02_segments09.csv,Frequency (Hz),Amplitude of x (µm),_child8,,,,2
+6,2,data/figure06/axis02_segments10.csv,Frequency (Hz),Amplitude of x (µm),_child9,,,,2
+6,2,data/figure06/axis02_segments11.csv,Frequency (Hz),Amplitude of x (µm),_child10,,,,2
+6,2,data/figure06/axis02_segments12.csv,Frequency (Hz),Amplitude of x (µm),_child11,,,,2
+6,3,data/figure06/axis03_series01.csv,y (µm),x (µm),_child0,#ff0000,-,None,721
+6,3,data/figure06/axis03_series02.csv,y (µm),x (µm),_child1,#000000,None,o,200
+6,3,data/figure06/axis03_series03.csv,y (µm),x (µm),_child2,#0000ff,None,o,1
+6,4,data/figure06/axis04_series01.csv,θ (deg),Mid-plane $p/p_a$,_child0,#ff0000,-,None,201
+6,4,data/figure06/axis04_series02.csv,θ (deg),Mid-plane $p/p_a$,_child1,#000000,None,o,26
+6,4,data/figure06/axis04_series03.csv,θ (deg),Mid-plane $p/p_a$,_child2,#ff0000,--,None,201
+6,4,data/figure06/axis04_series04.csv,θ (deg),Mid-plane $p/p_a$,_child3,#000000,None,o,26
+7,1,data/figure07/axis01_series01.csv,Shaft speed (rpm),Orbit RMS (µm),_child0,#0000ff,-,None,2
+7,1,data/figure07/axis01_series02.csv,Shaft speed (rpm),Orbit RMS (µm),_child1,#0000ff,--,None,2
+7,1,data/figure07/axis01_series03.csv,Shaft speed (rpm),Orbit RMS (µm),_child2,#ff0000,--,None,54
+7,1,data/figure07/axis01_series04.csv,Shaft speed (rpm),Orbit RMS (µm),_child3,"(0.12156862745098039, 0.4666666666666667, 0.7058823529411765)",None,*,1
+7,1,data/figure07/axis01_series05.csv,Shaft speed (rpm),Orbit RMS (µm),_child4,#000000,None,*,1
+7,1,data/figure07/axis01_series06.csv,Shaft speed (rpm),Orbit RMS (µm),_child5,#000000,None,o,1
+7,1,data/figure07/axis01_series07.csv,Shaft speed (rpm),Orbit RMS (µm),_child6,"(1.0, 0.4980392156862745, 0.054901960784313725)",None,o,1
+7,2,data/figure07/axis02_series01.csv,$\varepsilon_y$,$\varepsilon_x$,_child0,#000000,None,.,3827
+7,2,data/figure07/axis02_series02.csv,$\varepsilon_y$,$\varepsilon_x$,_child1,#000000,None,D,1
+7,2,data/figure07/axis02_series03.csv,$\varepsilon_y$,$\varepsilon_x$,_child2,#ff0000,--,None,129
+7,2,data/figure07/axis02_series04.csv,$\varepsilon_y$,$\varepsilon_x$,_child3,"(0.12156862745098039, 0.4666666666666667, 0.7058823529411765)",None,D,1
+7,2,data/figure07/axis02_series05.csv,$\varepsilon_y$,$\varepsilon_x$,_child4,#000000,:,None,200
+7,3,data/figure07/axis03_series01.csv,Shaft speed (rpm),Orbit RMS (µm),_child0,#0000ff,-,None,10
+7,3,data/figure07/axis03_series02.csv,Shaft speed (rpm),Orbit RMS (µm),_child1,#0000ff,--,None,4
+7,3,data/figure07/axis03_series03.csv,Shaft speed (rpm),Orbit RMS (µm),_child2,#ff0000,--,None,60
+7,3,data/figure07/axis03_series04.csv,Shaft speed (rpm),Orbit RMS (µm),_child3,"(0.12156862745098039, 0.4666666666666667, 0.7058823529411765)",None,*,1
+7,3,data/figure07/axis03_series05.csv,Shaft speed (rpm),Orbit RMS (µm),_child4,#000000,None,o,1
+7,3,data/figure07/axis03_series06.csv,Shaft speed (rpm),Orbit RMS (µm),_child5,#000000,None,s,1
+8,1,data/figure08/axis01_series01.csv,,Orbit RMS (µm),_child0,#0000ff,-,None,6
+8,1,data/figure08/axis01_series02.csv,,Orbit RMS (µm),_child1,#0000ff,--,None,14
+8,1,data/figure08/axis01_series03.csv,,Orbit RMS (µm),_child2,#ff0000,-,None,62
+8,1,data/figure08/axis01_series04.csv,,Orbit RMS (µm),_child3,#ff0000,--,None,40
+8,1,data/figure08/axis01_series05.csv,,Orbit RMS (µm),_child4,#ff0000,--,None,1
+8,1,data/figure08/axis01_series06.csv,,Orbit RMS (µm),_child5,#ff0000,-,None,21
+8,1,data/figure08/axis01_series07.csv,,Orbit RMS (µm),_child6,"(0.12156862745098039, 0.4666666666666667, 0.7058823529411765)",None,*,1
+8,1,data/figure08/axis01_series08.csv,,Orbit RMS (µm),_child7,#000000,None,o,1
+8,1,data/figure08/axis01_series09.csv,,Orbit RMS (µm),_child8,#000000,None,^,1
+8,1,data/figure08/axis01_series10.csv,,Orbit RMS (µm),_child9,#000000,None,D,1
+8,1,data/figure08/axis01_series11.csv,,Orbit RMS (µm),_child10,#000000,None,s,1
+8,2,data/figure08/axis02_series01.csv,$\varepsilon_y$,$\varepsilon_x$,_child0,#000000,:,None,200
+8,2,data/figure08/axis02_series02.csv,$\varepsilon_y$,$\varepsilon_x$,_child1,#ff0000,-,None,721
+8,3,data/figure08/axis03_series01.csv,$\varepsilon_y$,$\varepsilon_x$,_child0,#000000,:,None,200
+8,4,data/figure08/axis04_series01.csv,$\varepsilon_y$,$\varepsilon_x$,_child0,#000000,:,None,200
+8,4,data/figure08/axis04_series02.csv,$\varepsilon_y$,$\varepsilon_x$,_child1,#ff0000,-,None,4668
+9,1,data/figure09/axis01_series01.csv,Shaft speed (rpm),Orbit RMS (µm),_child0,#0000ff,-,None,16
+9,1,data/figure09/axis01_series02.csv,Shaft speed (rpm),Orbit RMS (µm),_child1,#0000ff,--,None,8
+9,1,data/figure09/axis01_series03.csv,Shaft speed (rpm),Orbit RMS (µm),_child2,#ff0000,-,None,49
+9,1,data/figure09/axis01_series04.csv,Shaft speed (rpm),Orbit RMS (µm),_child3,"(0.0, 0.62, 0.45)",:,None,213
+9,1,data/figure09/axis01_series05.csv,Shaft speed (rpm),Orbit RMS (µm),_child4,"(0.55, 0.27, 0.62)",:,None,470
+9,1,data/figure09/axis01_series06.csv,Shaft speed (rpm),Orbit RMS (µm),_child5,"(0.0, 0.62, 0.45)",--,None,108
+9,1,data/figure09/axis01_series07.csv,Shaft speed (rpm),Orbit RMS (µm),_child6,"(0.55, 0.27, 0.62)",--,None,320
+9,1,data/figure09/axis01_series08.csv,Shaft speed (rpm),Orbit RMS (µm),_child7,"(0.0, 0.62, 0.45)",-,None,56
+9,1,data/figure09/axis01_series09.csv,Shaft speed (rpm),Orbit RMS (µm),_child8,"(0.55, 0.27, 0.62)",-,None,161
+9,1,data/figure09/axis01_series10.csv,Shaft speed (rpm),Orbit RMS (µm),_child9,#ff0000,None,*,1
+9,1,data/figure09/axis01_series11.csv,Shaft speed (rpm),Orbit RMS (µm),_child12,#000000,None,v,1
+9,1,data/figure09/axis01_series12.csv,Shaft speed (rpm),Orbit RMS (µm),_child13,#000000,None,^,1
+10,1,data/figure10/axis01_series01.csv,$\Omega-\Omega_{\mathrm{NS}}$ (rpm),Orbit RMS (µm),_child0,#ff0000,-,None,51
+10,1,data/figure10/axis01_series02.csv,$\Omega-\Omega_{\mathrm{NS}}$ (rpm),Orbit RMS (µm),_child1,#000000,None,^,1
+10,1,data/figure10/axis01_series03.csv,$\Omega-\Omega_{\mathrm{NS}}$ (rpm),Orbit RMS (µm),_child2,#ff0000,-,None,96
+10,1,data/figure10/axis01_series04.csv,$\Omega-\Omega_{\mathrm{NS}}$ (rpm),Orbit RMS (µm),_child3,#000000,None,^,1
+10,1,data/figure10/axis01_series05.csv,$\Omega-\Omega_{\mathrm{NS}}$ (rpm),Orbit RMS (µm),_child4,#ff0000,--,None,19
+10,1,data/figure10/axis01_series06.csv,$\Omega-\Omega_{\mathrm{NS}}$ (rpm),Orbit RMS (µm),_child5,#ff0000,-,None,37
+10,1,data/figure10/axis01_series07.csv,$\Omega-\Omega_{\mathrm{NS}}$ (rpm),Orbit RMS (µm),_child6,#000000,None,x,1
+10,1,data/figure10/axis01_series08.csv,$\Omega-\Omega_{\mathrm{NS}}$ (rpm),Orbit RMS (µm),_child7,#000000,None,^,1
+10,1,data/figure10/axis01_series09.csv,$\Omega-\Omega_{\mathrm{NS}}$ (rpm),Orbit RMS (µm),_child8,#ff0000,--,None,32
+10,1,data/figure10/axis01_series10.csv,$\Omega-\Omega_{\mathrm{NS}}$ (rpm),Orbit RMS (µm),_child9,#ff0000,-,None,23
+10,1,data/figure10/axis01_series11.csv,$\Omega-\Omega_{\mathrm{NS}}$ (rpm),Orbit RMS (µm),_child10,#000000,None,x,1
+10,1,data/figure10/axis01_series12.csv,$\Omega-\Omega_{\mathrm{NS}}$ (rpm),Orbit RMS (µm),_child11,#000000,None,^,1
+10,1,data/figure10/axis01_series13.csv,$\Omega-\Omega_{\mathrm{NS}}$ (rpm),Orbit RMS (µm),_child12,#ff0000,--,None,49
+10,1,data/figure10/axis01_series14.csv,$\Omega-\Omega_{\mathrm{NS}}$ (rpm),Orbit RMS (µm),_child13,#ff0000,-,None,7
+10,1,data/figure10/axis01_series15.csv,$\Omega-\Omega_{\mathrm{NS}}$ (rpm),Orbit RMS (µm),_child14,#000000,None,x,1
+10,1,data/figure10/axis01_series16.csv,$\Omega-\Omega_{\mathrm{NS}}$ (rpm),Orbit RMS (µm),_child15,#000000,None,^,1
+10,1,data/figure10/axis01_series17.csv,$\Omega-\Omega_{\mathrm{NS}}$ (rpm),Orbit RMS (µm),_child16,#ff0000,--,None,55
+10,1,data/figure10/axis01_series18.csv,$\Omega-\Omega_{\mathrm{NS}}$ (rpm),Orbit RMS (µm),_child17,#ff0000,-,None,3
+10,1,data/figure10/axis01_series19.csv,$\Omega-\Omega_{\mathrm{NS}}$ (rpm),Orbit RMS (µm),_child18,#000000,None,x,1
+10,1,data/figure10/axis01_series20.csv,$\Omega-\Omega_{\mathrm{NS}}$ (rpm),Orbit RMS (µm),_child19,#000000,None,^,1
+10,1,data/figure10/axis01_series22.csv,$\Omega-\Omega_{\mathrm{NS}}$ (rpm),Orbit RMS (µm),_child21,#ff0000,None,*,1
+10,2,data/figure10/axis02_series01.csv,Rotor mass per bearing $m$ (kg),Shaft speed (rpm),_child1,#ff0000,-,None,6
+10,2,data/figure10/axis02_series02.csv,Rotor mass per bearing $m$ (kg),Shaft speed (rpm),_child2,#ff0000,None,*,6
+10,2,data/figure10/axis02_series04.csv,Rotor mass per bearing $m$ (kg),Shaft speed (rpm),_child4,#000000,--,None,4
+10,2,data/figure10/axis02_series05.csv,Rotor mass per bearing $m$ (kg),Shaft speed (rpm),_child5,#000000,None,x,4
+11,1,data/figure11/axis01_series01.csv,"Bearing number at the onset, $\Lambda$","Eccentricity at the onset, $\varepsilon$",_child1,#000000,-,None,8
+11,1,data/figure11/axis01_series02.csv,"Bearing number at the onset, $\Lambda$","Eccentricity at the onset, $\varepsilon$",_child2,#000000,None,D,7
+11,1,data/figure11/axis01_series03.csv,"Bearing number at the onset, $\Lambda$","Eccentricity at the onset, $\varepsilon$",_child3,#ff0000,-,None,6
+11,1,data/figure11/axis01_series04.csv,"Bearing number at the onset, $\Lambda$","Eccentricity at the onset, $\varepsilon$",_child4,"(0.12156862745098039, 0.4666666666666667, 0.7058823529411765)",None,o,1
+11,1,data/figure11/axis01_series05.csv,"Bearing number at the onset, $\Lambda$","Eccentricity at the onset, $\varepsilon$",_child5,"(1.0, 0.4980392156862745, 0.054901960784313725)",None,o,1
+11,1,data/figure11/axis01_series06.csv,"Bearing number at the onset, $\Lambda$","Eccentricity at the onset, $\varepsilon$",_child6,"(0.17254901960784313, 0.6274509803921569, 0.17254901960784313)",None,s,1
+11,1,data/figure11/axis01_series07.csv,"Bearing number at the onset, $\Lambda$","Eccentricity at the onset, $\varepsilon$",_child7,"(0.8392156862745098, 0.15294117647058825, 0.1568627450980392)",None,s,1
+11,1,data/figure11/axis01_series08.csv,"Bearing number at the onset, $\Lambda$","Eccentricity at the onset, $\varepsilon$",_child8,"(0.5803921568627451, 0.403921568627451, 0.7411764705882353)",None,s,1
+11,1,data/figure11/axis01_series09.csv,"Bearing number at the onset, $\Lambda$","Eccentricity at the onset, $\varepsilon$",_child9,"(0.5490196078431373, 0.33725490196078434, 0.29411764705882354)",None,s,1

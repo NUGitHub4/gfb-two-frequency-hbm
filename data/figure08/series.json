@@ -1,0 +1,194 @@
+{
+  "figure": 8,
+  "coordinates": "Values as supplied to the plotting axes, before rendering. Axis labels give the plotted quantities and units.",
+  "axes": [
+    {
+      "axis": 0,
+      "x_label": "",
+      "y_label": "Orbit RMS (µm)",
+      "x_limits": [
+        10500.0,
+        15500.0
+      ],
+      "y_limits": [
+        -28.967741935483872,
+        42.0
+      ],
+      "series": [
+        {
+          "file": "axis01_series01.csv",
+          "label": "_child0",
+          "color": "#0000ff",
+          "line_style": "-",
+          "marker": "None",
+          "points": 6
+        },
+        {
+          "file": "axis01_series02.csv",
+          "label": "_child1",
+          "color": "#0000ff",
+          "line_style": "--",
+          "marker": "None",
+          "points": 14
+        },
+        {
+          "file": "axis01_series03.csv",
+          "label": "_child2",
+          "color": "#ff0000",
+          "line_style": "-",
+          "marker": "None",
+          "points": 62
+        },
+        {
+          "file": "axis01_series04.csv",
+          "label": "_child3",
+          "color": "#ff0000",
+          "line_style": "--",
+          "marker": "None",
+          "points": 40
+        },
+        {
+          "file": "axis01_series05.csv",
+          "label": "_child4",
+          "color": "#ff0000",
+          "line_style": "--",
+          "marker": "None",
+          "points": 1
+        },
+        {
+          "file": "axis01_series06.csv",
+          "label": "_child5",
+          "color": "#ff0000",
+          "line_style": "-",
+          "marker": "None",
+          "points": 21
+        },
+        {
+          "file": "axis01_series07.csv",
+          "label": "_child6",
+          "color": "(0.12156862745098039, 0.4666666666666667, 0.7058823529411765)",
+          "line_style": "None",
+          "marker": "*",
+          "points": 1
+        },
+        {
+          "file": "axis01_series08.csv",
+          "label": "_child7",
+          "color": "#000000",
+          "line_style": "None",
+          "marker": "o",
+          "points": 1
+        },
+        {
+          "file": "axis01_series09.csv",
+          "label": "_child8",
+          "color": "#000000",
+          "line_style": "None",
+          "marker": "^",
+          "points": 1
+        },
+        {
+          "file": "axis01_series10.csv",
+          "label": "_child9",
+          "color": "#000000",
+          "line_style": "None",
+          "marker": "D",
+          "points": 1
+        },
+        {
+          "file": "axis01_series11.csv",
+          "label": "_child10",
+          "color": "#000000",
+          "line_style": "None",
+          "marker": "s",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "axis": 1,
+      "x_label": "$\\varepsilon_y$",
+      "y_label": "$\\varepsilon_x$",
+      "x_limits": [
+        -1.25,
+        1.25
+      ],
+      "y_limits": [
+        1.12,
+        -0.8799999999999999
+      ],
+      "series": [
+        {
+          "file": "axis02_series01.csv",
+          "label": "_child0",
+          "color": "#000000",
+          "line_style": ":",
+          "marker": "None",
+          "points": 200
+        },
+        {
+          "file": "axis02_series02.csv",
+          "label": "_child1",
+          "color": "#ff0000",
+          "line_style": "-",
+          "marker": "None",
+          "points": 721
+        }
+      ]
+    },
+    {
+      "axis": 2,
+      "x_label": "$\\varepsilon_y$",
+      "y_label": "$\\varepsilon_x$",
+      "x_limits": [
+        -1.25,
+        1.25
+      ],
+      "y_limits": [
+        1.12,
+        -0.8799999999999999
+      ],
+      "series": [
+        {
+          "file": "axis03_series01.csv",
+          "label": "_child0",
+          "color": "#000000",
+          "line_style": ":",
+          "marker": "None",
+          "points": 200
+        }
+      ]
+    },
+    {
+      "axis": 3,
+      "x_label": "$\\varepsilon_y$",
+      "y_label": "$\\varepsilon_x$",
+      "x_limits": [
+        -1.25,
+        1.25
+      ],
+      "y_limits": [
+        1.12,
+        -0.8799999999999999
+      ],
+      "series": [
+        {
+          "file": "axis04_series01.csv",
+          "label": "_child0",
+          "color": "#000000",
+          "line_style": ":",
+          "marker": "None",
+          "points": 200
+        },
+        {
+          "file": "axis04_series02.csv",
+          "label": "_child1",
+          "color": "#ff0000",
+          "line_style": "-",
+          "marker": "None",
+          "points": 4668
+        }
+      ]
+    }
+  ]
+}
